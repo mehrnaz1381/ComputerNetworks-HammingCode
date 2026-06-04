@@ -6,7 +6,7 @@ Implementation of Hamming Code in C++.
 
 - Hamming code generation
 - Error detection
-- Single-bit error correction mechanism
+- Single-bit error correction
 
 ## Example
 
@@ -15,8 +15,3 @@ Input:
 
 Generated Hamming Code:
 001001001010000111010
-
-## Tests
-
-1. No error detection
-2. Single-bit error detection
